@@ -1,0 +1,5 @@
+# Kisisel MobaXterm ayarlari ve terminal loglari asla depoya girmesin
+*.ini
+*.ini.yedek_*
+MobaXterm_*.txt
+*.log
